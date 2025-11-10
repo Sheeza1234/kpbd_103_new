@@ -1,16 +1,19 @@
 {
   "expo": {
-    "name": "KPB_ID",
-    "slug": "katolikongpinoybh",
-    "version": "1.0.6",
+    "name": "KPB_ID_New",
+    "slug": "katolikongpinoybhv2",
+    "version": "10.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "extra": {
+      "router": {
+        "origin": "https://rork.com/"
+      },
       "eas": {
-        "projectId": "8fad42ba-8e2f-4bc3-b086-04c4b1afa2b2"
+        "projectId": "621d289e-bde9-4901-a3b2-95d2932ac16a"
       }
     },
     "splash": {
@@ -20,11 +23,11 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "app.rork.katolikongpinoybh",
+      "bundleIdentifier": "app.rork.katolikongpinoybhv2",
       "infoPlist": {
         "NSCameraUsageDescription": "Allow $(PRODUCT_NAME) to access your camera to capture and upload your profile photo for member verification and to scan QR codes for checking member identity cards at events and gatherings",
         "NSMicrophoneUsageDescription": "Allow $(PRODUCT_NAME) to access your microphone",
-        "NSPhotoLibraryUsageDescription": "Allow $(PRODUCT_NAME) to access your photo library so you can download your profile ID for your KPB membership card.",
+        "NSPhotoLibraryUsageDescription": "Allow $(PRODUCT_NAME) to access your photo library so you can download your profile ID for your KPB membership card.",
         "NSPhotoLibraryAddUsageDescription": "Allow $(PRODUCT_NAME) to save photos."
       },
       "entitlements": {
@@ -36,7 +39,8 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "app.rork.katolikongpinoybh",
+      "package": "app.rork.katolikongpinoybhv2",
+      "versionCode": 10,
       "permissions": [
         "CAMERA",
         "RECORD_AUDIO",
@@ -49,8 +53,12 @@
         "ACCESS_MEDIA_LOCATION",
         "android.permission.RECEIVE_BOOT_COMPLETED",
         "android.permission.SCHEDULE_EXACT_ALARM",
-        "android.permission.REQUEST_INSTALL_PACKAGES",
-        "INTERNET"
+        "INTERNET",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_MEDIA_LOCATION"
       ]
     },
     "web": {
@@ -74,7 +82,7 @@
       [
         "expo-media-library",
         {
-          "photosPermission": "Allow $(PRODUCT_NAME) to access your photo library so you can download your profile ID for your KPB membership card.",
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photo library so you can download your profile ID for your KPB membership card.",
           "savePhotosPermission": "Allow $(PRODUCT_NAME) to save photos.",
           "isAccessMediaLocationEnabled": true
         }

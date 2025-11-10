@@ -1,4 +1,4 @@
-package app.rork.katolikongpinoybh
+package app.rork.katolikongpinoybhv2
 import expo.modules.splashscreen.SplashScreenManager
 
 import android.os.Build

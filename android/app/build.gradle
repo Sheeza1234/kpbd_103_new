@@ -87,13 +87,13 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace 'app.rork.katolikongpinoybh'
+    namespace 'app.rork.katolikongpinoybhv2'
     defaultConfig {
-        applicationId 'app.rork.katolikongpinoybh'
+        applicationId 'app.rork.katolikongpinoybhv2'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0.6"
+        versionCode 10
+        versionName "10.0.0"
     }
     signingConfigs {
         debug {

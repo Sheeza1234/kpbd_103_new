@@ -597,7 +597,7 @@ export default function RootLayout() {
           console.log('✅ validateAndCleanStorage done');
         } catch (storageError) {
           console.error('🔥 Storage initialization crashed:', storageError);
-          Alert.alert('Startup Error', storageError?.message || 'Unknown storage error');
+        
         }
       };
 
