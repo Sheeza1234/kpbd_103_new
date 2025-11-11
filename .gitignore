@@ -36,3 +36,4 @@ yarn-error.*
 *.tsbuildinfo
 .vercel
 *.apk
+build-*.apk
