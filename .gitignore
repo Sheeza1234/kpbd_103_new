@@ -37,3 +37,4 @@ yarn-error.*
 .vercel
 *.apk
 build-*.apk
+build-*.apk
